@@ -1,0 +1,13 @@
+C:\Users\gabf1\source\repos\QuittableApp\QuittableApp\bin\Debug\netcoreapp3.1\QuittableApp..exe
+C:\Users\gabf1\source\repos\QuittableApp\QuittableApp\bin\Debug\netcoreapp3.1\QuittableApp..deps.json
+C:\Users\gabf1\source\repos\QuittableApp\QuittableApp\bin\Debug\netcoreapp3.1\QuittableApp..runtimeconfig.json
+C:\Users\gabf1\source\repos\QuittableApp\QuittableApp\bin\Debug\netcoreapp3.1\QuittableApp..runtimeconfig.dev.json
+C:\Users\gabf1\source\repos\QuittableApp\QuittableApp\bin\Debug\netcoreapp3.1\QuittableApp..dll
+C:\Users\gabf1\source\repos\QuittableApp\QuittableApp\bin\Debug\netcoreapp3.1\QuittableApp..pdb
+C:\Users\gabf1\source\repos\QuittableApp\QuittableApp\obj\Debug\netcoreapp3.1\QuittableApp..csproj.AssemblyReference.cache
+C:\Users\gabf1\source\repos\QuittableApp\QuittableApp\obj\Debug\netcoreapp3.1\QuittableApp..AssemblyInfoInputs.cache
+C:\Users\gabf1\source\repos\QuittableApp\QuittableApp\obj\Debug\netcoreapp3.1\QuittableApp..AssemblyInfo.cs
+C:\Users\gabf1\source\repos\QuittableApp\QuittableApp\obj\Debug\netcoreapp3.1\QuittableApp..csproj.CoreCompileInputs.cache
+C:\Users\gabf1\source\repos\QuittableApp\QuittableApp\obj\Debug\netcoreapp3.1\QuittableApp..dll
+C:\Users\gabf1\source\repos\QuittableApp\QuittableApp\obj\Debug\netcoreapp3.1\QuittableApp..pdb
+C:\Users\gabf1\source\repos\QuittableApp\QuittableApp\obj\Debug\netcoreapp3.1\QuittableApp..genruntimeconfig.cache
